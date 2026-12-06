@@ -201,7 +201,6 @@ for you.
 
 ## What it can't do
 
-- Join VAC-secured servers while in Xash3D / bhop mode, or use motion blur / bhop in Steam mode
 - Change the HUD colour or radar in the Steam client
 - Run AMX Mod X plugins in Xash3D modes or on other people's servers
 - Steam account sync, Discord status, an in-game matchmaking tab, or GoldClient's demo-viewer extras (they live inside its own engine)
